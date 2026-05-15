@@ -1,0 +1,2 @@
+# NL2Net-Reproduction
+論文Nonlocal_and_Local_Feature-Coupled_Self-Supervised_Network_for_Hyperspectral_Anomaly_Detection程式碼復現
